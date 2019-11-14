@@ -1,3 +1,5 @@
+Welcome the wiki of the Processing for Android website! The site is hosted at http://p5android.org/
+
 ## Translating the website
 
 Translations into other languages are highly appreciated. If you want to create a translation of the website's contents, please follow the steps below:
