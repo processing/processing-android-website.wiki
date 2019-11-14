@@ -1,4 +1,4 @@
-## Welcome to the processing-android-website wiki!
+## Translating the website
 
 Translations into other languages are highly appreciated. If you want to create a translation of the website's contents, please follow the steps below:
 
